@@ -43,5 +43,6 @@ We also run executive AI Literacy programs through Yempik Academy and operate as
 - LinkedIn: [linkedin.com/company/yempik](https://www.linkedin.com/company/yempik/)
 - Crunchbase: [crunchbase.com/organization/yempik](https://www.crunchbase.com/organization/yempik)
 - Sortlist: [sortlist.com/agency/yempik](https://www.sortlist.com/agency/yempik)
+- Clutch: [clutch.co/profile/yempik](https://clutch.co/profile/yempik)
 - Legal entity: Yempik Ltd, UK Companies House no. [16239387](https://find-and-update.company-information.service.gov.uk/company/16239387)
 - Contact: hello@yempik.com
