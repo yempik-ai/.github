@@ -25,11 +25,12 @@ We also run executive AI Literacy programs through Yempik Academy and operate as
 | [reword](https://github.com/yempik-ai/reword) | In-place copy editor for websites whose copy lives in code, backed by git pull requests. |
 | [keyover](https://github.com/yempik-ai/keyover) | Zero-dependency API key failover fetch wrapper for OpenAI, Anthropic, and the AI SDK. |
 | [yempik-skills](https://github.com/yempik-ai/yempik-skills) | Reusable operational skills and workflow specifications. |
+| [research](https://github.com/yempik-ai/research) | Open datasets, Frictionless schemas, and reproducible methodology for Yempik Research (CC BY 4.0). |
 
 ## Research and public frameworks
 
 - **[Company Brain Maturity Model (L0-L4)](https://www.yempik.com/en/company-brain-maturity)**: Five-level framework and self-assessment measuring whether an organization's operational knowledge is ready for AI agents.
-- **[Yempik Research: Custom-order manufacturing 2026](https://www.yempik.com/ricerca/commesse-manifattura)**: Field study on operational bottlenecks between quotes, engineering, and shop floor in Italian custom-order manufacturing.
+- **[Yempik Research: Custom-order manufacturing 2026](https://www.yempik.com/ricerca/commesse-manifattura)** ([open dataset on GitHub](https://github.com/yempik-ai/research)): Verified 2025 balance-sheet study (10 machinery builders across Turin, Brescia, and Bergamo, CC BY 4.0) and field survey on custom-order manufacturing.
 - **[Intarget AI adoption case study](https://www.yempik.com/adozione-ai-intarget-simone-bova)**: Moving from individual AI assistants to shared Claude Code workflows and governed adoption across technical teams.
 
 ## Founders
